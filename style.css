@@ -1,0 +1,200 @@
+/* ================= COLORS ================= */
+:root{
+    --primary:#38BDF8;      /* sky blue */
+    --secondary:#22C55E;    /* green */
+    --accent1:#FACC15;      /* yellow */
+    --accent2:#FB923C;      /* orange */
+    --dark:#1E293B;         /* navy */
+    --light:#ffffff;
+    --bg:#f1f5f9;
+}
+
+
+/* ================= GLOBAL ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--dark);
+    line-height:1.6;
+}
+
+section{
+    padding:80px 20px;
+    text-align:center;
+}
+
+h2{
+    margin-bottom:40px;
+    font-size:32px;
+}
+
+
+/* ================= HEADER ================= */
+header{
+    background:var(--dark);
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:var(--accent1);
+}
+
+.btn{
+    background:var(--accent2);
+    padding:8px 14px;
+    border-radius:6px;
+}
+
+
+/* ================= HERO ================= */
+.hero{
+    height:90vh;
+    background:linear-gradient(135deg, var(--primary), var(--secondary));
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.cta{
+    display:inline-block;
+    background:var(--accent2);
+    color:white;
+    padding:12px 25px;
+    border-radius:8px;
+    margin-top:20px;
+    font-weight:bold;
+}
+
+.cta:hover{
+    background:var(--accent1);
+    color:var(--dark);
+}
+
+
+/* ================= MISSION ================= */
+.mission{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.mission-box{
+    background:white;
+    padding:30px;
+    max-width:400px;
+    border-radius:12px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.08);
+}
+
+
+/* ================= COURSES ================= */
+.courses{
+    background:white;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr); /* 3 PER ROW */
+    gap:25px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    border-top:6px solid var(--secondary);
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+
+/* ================= AGE ================= */
+.age{
+    background:var(--primary);
+    color:white;
+}
+
+.age-grid{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.age-box{
+    background:white;
+    color:var(--dark);
+    padding:25px;
+    border-radius:10px;
+    width:260px;
+}
+
+
+/* ================= CONTACT ================= */
+.contact{
+    background:var(--secondary);
+    color:white;
+}
+
+
+/* ================= FOOTER ================= */
+footer{
+    background:var(--dark);
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+    .card-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px){
+    .card-container{
+        grid-template-columns:1fr;
+    }
+
+    header{
+        flex-direction:column;
+        gap:10px;
+    }
+}
